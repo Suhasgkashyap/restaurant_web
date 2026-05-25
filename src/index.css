@@ -1,0 +1,50 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=JetBrains+Mono:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-serif: "Playfair Display", Georgia, serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  /* Custom Brand Colors for Fine Dining */
+  --color-gold-50: #fbf9f5;
+  --color-gold-100: #f4edd4;
+  --color-gold-200: #e2cca6;
+  --color-gold-300: #d4bc8f;
+  --color-gold-400: #c5a880;
+  --color-gold-500: #b08d5c;
+  --color-gold-600: #987345;
+  --color-gold-700: #805c34;
+  --color-gold-800: #654625;
+  --color-gold-900: #493118;
+
+  --color-luxury-cream: #faf8f5;
+  --color-luxury-sand: #f0ebe1;
+  --color-luxury-charcoal: #121212;
+  --color-luxury-slate: #1c1f21;
+}
+
+/* Base style resets */
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-luxury-cream);
+  color: var(--color-luxury-charcoal);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Elegant scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-luxury-cream);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-gold-300);
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-gold-500);
+}
+

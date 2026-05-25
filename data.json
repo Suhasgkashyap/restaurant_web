@@ -1,0 +1,69 @@
+{
+  "reservations": [
+    {
+      "id": "res-1",
+      "name": "Victoria Hawthorne",
+      "email": "victoria@hawthorne.com",
+      "phone": "+1 (555) 234-5678",
+      "date": "2026-05-25",
+      "time": "19:00",
+      "guests": 4,
+      "status": "approved",
+      "specialRequests": "Anniversary dinner. Window table with garden view is highly requested.",
+      "seatingArea": "dining-room",
+      "createdAt": "2026-05-25T03:21:54.045Z"
+    },
+    {
+      "id": "res-2",
+      "name": "Arthur Pendelton",
+      "email": "arthur.p@heritage.org",
+      "phone": "+1 (555) 876-5432",
+      "date": "2026-05-25",
+      "time": "20:30",
+      "guests": 2,
+      "status": "approved",
+      "specialRequests": "Slight gluten allergy. Needs GF accommodations.",
+      "seatingArea": "chefs-counter",
+      "createdAt": "2026-05-25T03:21:54.047Z"
+    },
+    {
+      "id": "res-3",
+      "name": "Cassandra Caine",
+      "email": "cass@cainelaw.com",
+      "phone": "+1 (555) 987-1234",
+      "date": "2026-05-26",
+      "time": "18:00",
+      "guests": 6,
+      "status": "pending",
+      "specialRequests": "Corporate client dinner. Quiet area preferred.",
+      "seatingArea": "terrace",
+      "createdAt": "2026-05-25T03:21:54.047Z"
+    }
+  ],
+  "reviews": [
+    {
+      "id": "rev-1",
+      "name": "Dr. Evelyn Montgomery",
+      "rating": 5,
+      "comment": "The Truffle Capellini is divine. The staff handles pairings with remarkable grace. Truly the finest culinary gem in the city. The terrace dining is magical under soft lights.",
+      "date": "2026-05-10",
+      "approved": true
+    },
+    {
+      "id": "rev-2",
+      "name": "Marcus Sterling",
+      "rating": 5,
+      "comment": "Exceptional dry aged Ribeye. Flawlessly cooked, exquisite crust, melt-in-your-mouth tenderness. The Smoked Fig Old Fashioned is a absolute masterpiece of mixology.",
+      "date": "2026-05-18",
+      "approved": true
+    },
+    {
+      "id": "rev-3",
+      "name": "Sienna Westbrook",
+      "rating": 4,
+      "comment": "A lovely atmospheric dinner. Service was slightly slow at the turn, but the hand-dived scallops completely made up for it. Saffron sea bass is highly recommended.",
+      "date": "2026-05-22",
+      "approved": true
+    }
+  ]
+}
